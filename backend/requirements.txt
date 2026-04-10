@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydriller
+radon
+python-dotenv
+gitpython
+requests
+google-generativeai
